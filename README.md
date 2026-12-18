@@ -1,36 +1,38 @@
-# 03 JavaScript: Password Generator
-[Launch Password Generator]()
+# Password Generator
 
-Create an application that generates a random password based on user-selected criteria. This app will run in the browser and feature dynamically updated HTML and CSS powered by your JavaScript code. It will also feature a clean and polished user interface and be responsive, ensuring that it adapts to multiple screen sizes.
+This browser application makes a random password from the length and character types that you select.
 
+> **Context:** I made this project in 2021 as homework for the Columbia Engineering Full Stack Web Development Boot Camp (Unit 03). The boot camp supplied the assignment and some starter code. I do not maintain this project. For my current work, see [pgpguru.github.io](https://pgpguru.github.io/).
 
-<img src="Capture.PNG">
+## Live demo
 
+[https://pgpguru.github.io/03-pswd_gen/](https://pgpguru.github.io/03-pswd_gen/)
 
-## User Story
+![Screenshot of Password Generator](Capture.PNG)
 
-```
-AS AN employee with access to sensitive data
-I WANT to randomly generate a password that meets certain criteria
-SO THAT I can create a strong password that provides greater security
-```
+## Functions
 
-## Acceptance Criteria
+- Asks for a password length from 8 to 128 characters.
+- Asks which character types to use: lowercase, uppercase, numbers and special characters.
+- Shows an error if you select no character type.
+- Shows the password on the page.
 
-```
-GIVEN I need a new, secure password
-WHEN I click the button to generate a password
-THEN I am presented with a series of prompts for password criteria
-WHEN prompted for password criteria
-THEN I select which criteria to include in the password
-WHEN prompted for the length of the password
-THEN I choose a length of at least 8 characters and no more than 128 characters
-WHEN prompted for character types to include in the password
-THEN I choose lowercase, uppercase, numeric, and/or special characters
-WHEN I answer each prompt
-THEN my input should be validated and at least one character type should be selected
-WHEN all prompts are answered
-THEN a password is generated that matches the selected criteria
-WHEN the password is generated
-THEN the password is either displayed in an alert or written to the page
-```
+## Technology
+
+| Part | Technology |
+| --- | --- |
+| Page | HTML5, CSS3 |
+| Logic | JavaScript |
+
+## Open the project on your computer
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/pgpguru/03-pswd_gen.git
+   ```
+2. Go to the project folder:
+   ```bash
+   cd 03-pswd_gen
+   ```
+3. Open `index.html` in a web browser.
+
